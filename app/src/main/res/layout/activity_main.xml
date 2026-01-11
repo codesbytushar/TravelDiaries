@@ -21,7 +21,7 @@
             android:id="@+id/titleText"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="My Journey"
+            android:text="@string/title_my_journey"
             android:textSize="24sp"
             android:textStyle="bold"
             android:textColor="#333333" />
@@ -33,14 +33,16 @@
             android:layout_height="52dp"
             android:layout_marginTop="16dp"
             android:background="@drawable/bg_search_rounded"
-            android:hint="Search for places"
+            android:hint="@string/hint_search_places"
             android:textColor="#333333"
             android:textColorHint="#888888"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
-            android:singleLine="true"/>
+            android:singleLine="true"
+            android:inputType="text"
+            android:autofillHints="none"/>
 
-    </LinearLayout> <!-- ✅ HEADER CLOSED PROPERLY -->
+    </LinearLayout>
 
     <!-- TRIPS GRID -->
     <androidx.recyclerview.widget.RecyclerView
@@ -67,19 +69,22 @@
             android:layout_width="0dp"
             android:layout_height="28dp"
             android:layout_weight="1"
-            android:src="@android:drawable/ic_menu_view" />
+            android:src="@android:drawable/ic_menu_view"
+            android:contentDescription="@string/desc_nav_home" />
 
         <ImageView
             android:layout_width="0dp"
             android:layout_height="28dp"
             android:layout_weight="1"
-            android:src="@android:drawable/ic_menu_compass" />
+            android:src="@android:drawable/ic_menu_compass"
+            android:contentDescription="@string/desc_nav_explore" />
 
         <ImageView
             android:layout_width="0dp"
             android:layout_height="28dp"
             android:layout_weight="1"
-            android:src="@android:drawable/ic_menu_myplaces" />
+            android:src="@android:drawable/ic_menu_myplaces"
+            android:contentDescription="@string/desc_nav_profile" />
     </LinearLayout>
 
     <!-- ADD TRIP BUTTON -->
@@ -90,7 +95,7 @@
         android:layout_gravity="bottom|end"
         android:layout_marginEnd="24dp"
         android:layout_marginBottom="96dp"
-        android:contentDescription="Add Trip"
+        android:contentDescription="@string/desc_add_trip"
         android:src="@android:drawable/ic_input_add"
         app:backgroundTint="#A5C9CA" />
 
